@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ŞOS ORHIDEELOR, NR.15A, CLADIREA ORHIDEEA TOWERS. ETAJELE 10.11 SI 12 |
 | Website | [https://www.bitdefender.ro](https://www.bitdefender.ro) |
 | Careers | [https://www.bitdefender.com/ro-ro/company/careers/jobs](https://www.bitdefender.com/ro-ro/company/careers/jobs) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-11-29 |
 
 ## Current Job Listings (36)
 
-_Generated: 2026-11-28T15:17:48.987Z_
+_Generated: 2026-11-29T15:20:09.372Z_
 
 ### AI Security Reseacher
 
@@ -207,14 +207,14 @@ _Generated: 2026-11-28T15:17:48.987Z_
 
 ### Software Engineer
 
-- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5018806101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5018806101)
+- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5018821101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5018821101)
 - **Work Mode:** on-site
 - **Location:** Iasi
 - **Status:** scraped
 
 ### Software Engineer
 
-- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5018821101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5018821101)
+- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5018806101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5018806101)
 - **Work Mode:** on-site
 - **Location:** Iasi
 - **Status:** scraped
