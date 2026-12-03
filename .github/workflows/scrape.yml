@@ -323,4 +323,22 @@ jobs:
           gh issue create \
             --title "Auto-heal: scrape workflow failed $(date -u +%Y-%m-%d)" \
             --label auto-heal \
+
+  autoheal-close:
+    # autoheal-dedupe-v1: a passing run closes the open "Auto-heal: scrape workflow" issue.
+    runs-on: ubuntu-latest
+    needs: scrape
+    if: success()
+    permissions:
+      issues: write
+    steps:
+      - name: Close the auto-heal issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          for n in $(gh issue list --label auto-heal --state open --search "Auto-heal: scrape workflow in:title" --json number --jq '.[].number'); do
+            gh issue comment "$n" --body "The scrape workflow passes again: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Closing automatically; a new failure opens a new issue."
+            gh issue close "$n" --reason completed
+          done
             --body "$BODY"
