@@ -104,7 +104,8 @@ jobs:
         # -- that exact failure mode (a live external test dependency blocking
         # the whole pipeline for days) took down a fleet-adjacent scraper on
         # 2026-09-24. Test results are still generated and uploaded either way.
-        continue-on-error: true
+        # 2026-12: a failing test now fails the run and opens the auto-heal issue (it was non-blocking since the 2026-09-24 demoanaf.ro incident).
+        continue-on-error: false
         run: |
           mkdir -p docs/test-results
           npm run test:unit
@@ -116,7 +117,8 @@ jobs:
         # Same live demoanaf.ro/cuifirma.ro dependency as the unit suite above
         # (workflow.test.js also calls anaf.searchCompany) -- non-blocking for
         # the same reason.
-        continue-on-error: true
+        # 2026-12: a failing test now fails the run and opens the auto-heal issue (it was non-blocking since the 2026-09-24 demoanaf.ro incident).
+        continue-on-error: false
         run: |
           mkdir -p docs/test-results
           npm run test:integration
@@ -150,7 +152,8 @@ jobs:
         # Same live demoanaf.ro dependency (scraper.test.js calls searchCompany)
         # -- non-blocking so a broken external demo endpoint can't also skip
         # Consistency Tests below, after a scrape that already succeeded.
-        continue-on-error: true
+        # 2026-12: a failing test now fails the run and opens the auto-heal issue (it was non-blocking since the 2026-09-24 demoanaf.ro incident).
+        continue-on-error: false
         run: |
           mkdir -p docs/test-results
           npm run test:e2e
