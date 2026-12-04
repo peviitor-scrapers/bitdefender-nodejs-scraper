@@ -341,4 +341,3 @@ jobs:
             gh issue comment "$n" --body "The scrape workflow passes again: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Closing automatically; a new failure opens a new issue."
             gh issue close "$n" --reason completed
           done
-            --body "$BODY"
