@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ŞOS ORHIDEELOR, NR.15A, CLADIREA ORHIDEEA TOWERS. ETAJELE 10.11 SI 12 |
 | Website | [https://www.bitdefender.ro](https://www.bitdefender.ro) |
 | Careers | [https://www.bitdefender.com/ro-ro/company/careers/jobs](https://www.bitdefender.com/ro-ro/company/careers/jobs) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
 ## Current Job Listings (35)
 
-_Generated: 2026-12-03T06:43:01.846Z_
+_Generated: 2026-12-04T14:34:16.927Z_
 
 ### AI Security Reseacher
 
@@ -70,13 +70,6 @@ _Generated: 2026-12-03T06:43:01.846Z_
 - **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5025620101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5025620101)
 - **Work Mode:** on-site
 - **Location:** România
-- **Status:** scraped
-
-### Data Analyst
-
-- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4991301101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4991301101)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
 - **Status:** scraped
 
 ### DevOps Engineer
@@ -138,6 +131,13 @@ _Generated: 2026-12-03T06:43:01.846Z_
 ### NodeJS Developer
 
 - **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4876431101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4876431101)
+- **Work Mode:** on-site
+- **Location:** Bucuresti
+- **Status:** scraped
+
+### Node.js Developer - B2B2C Cloud
+
+- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5040307101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5040307101)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
