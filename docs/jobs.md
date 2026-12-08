@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ŞOS ORHIDEELOR, NR.15A, CLADIREA ORHIDEEA TOWERS. ETAJELE 10.11 SI 12 |
 | Website | [https://www.bitdefender.ro](https://www.bitdefender.ro) |
 | Careers | [https://www.bitdefender.com/ro-ro/company/careers/jobs](https://www.bitdefender.com/ro-ro/company/careers/jobs) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
-## Current Job Listings (35)
+## Current Job Listings (30)
 
-_Generated: 2026-12-07T18:52:56.115Z_
+_Generated: 2026-12-08T17:56:23.423Z_
 
 ### AI Security Reseacher
 
@@ -26,13 +26,6 @@ _Generated: 2026-12-07T18:52:56.115Z_
 ### B2B2C Cloud Solutions Architect
 
 - **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4952935101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4952935101)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
-
-### Backend Developer (NodeJS)
-
-- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4986569101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4986569101)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
@@ -93,13 +86,6 @@ _Generated: 2026-12-07T18:52:56.115Z_
 - **Location:** Bucuresti
 - **Status:** scraped
 
-### iOS Software Developer
-
-- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4936136101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4936136101)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
-
 ### Lead Data Scientist
 
 - **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4925958101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4925958101)
@@ -128,13 +114,6 @@ _Generated: 2026-12-07T18:52:56.115Z_
 - **Location:** Bucuresti
 - **Status:** scraped
 
-### NodeJS Developer
-
-- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4876431101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4876431101)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
-
 ### Node.js Developer - B2B2C Cloud
 
 - **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5040307101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5040307101)
@@ -145,13 +124,6 @@ _Generated: 2026-12-07T18:52:56.115Z_
 ### Partners Success Manager (EMEA)
 
 - **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4975856101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4975856101)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
-
-### QA Automation Engineer
-
-- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4995086101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4995086101)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
@@ -210,13 +182,6 @@ _Generated: 2026-12-07T18:52:56.115Z_
 - **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5018806101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5018806101)
 - **Work Mode:** on-site
 - **Location:** Iasi
-- **Status:** scraped
-
-### Software QA Engineer for Cloud Services
-
-- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4967011101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4967011101)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
 - **Status:** scraped
 
 ### Strategic Account Manager DACH
