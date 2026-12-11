@@ -323,6 +323,7 @@ jobs:
           gh issue create \
             --title "Auto-heal: scrape workflow failed $(date -u +%Y-%m-%d)" \
             --label auto-heal \
+            --body "$BODY"
 
   autoheal-close:
     # autoheal-dedupe-v1: a passing run closes the open "Auto-heal: scrape workflow" issue.
