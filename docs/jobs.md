@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ŞOS ORHIDEELOR, NR.15A, CLADIREA ORHIDEEA TOWERS. ETAJELE 10.11 SI 12 |
 | Website | [https://www.bitdefender.ro](https://www.bitdefender.ro) |
 | Careers | [https://www.bitdefender.com/ro-ro/company/careers/jobs](https://www.bitdefender.com/ro-ro/company/careers/jobs) |
-| Last Scraped | 2026-12-12 |
+| Last Scraped | 2026-12-13 |
 
 ## Current Job Listings (30)
 
-_Generated: 2026-12-12T21:51:50.493Z_
+_Generated: 2026-12-13T21:08:46.803Z_
 
 ### AI Security Reseacher
 
