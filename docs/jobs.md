@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ŞOS ORHIDEELOR, NR.15A, CLADIREA ORHIDEEA TOWERS. ETAJELE 10.11 SI 12 |
 | Website | [https://www.bitdefender.ro](https://www.bitdefender.ro) |
 | Careers | [https://www.bitdefender.com/ro-ro/company/careers/jobs](https://www.bitdefender.com/ro-ro/company/careers/jobs) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
 ## Current Job Listings (29)
 
-_Generated: 2026-12-15T01:05:25.315Z_
+_Generated: 2026-12-16T02:05:30.366Z_
 
 ### AI Security Reseacher
 
@@ -40,13 +40,6 @@ _Generated: 2026-12-15T01:05:25.315Z_
 ### Business Technical Support Specialist
 
 - **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4908018101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4908018101)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
-
-### C++ Software Developer – Endpoint Security Windows
-
-- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5026024101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5026024101)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
@@ -126,6 +119,13 @@ _Generated: 2026-12-15T01:05:25.315Z_
 - **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4975856101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4975856101)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
+- **Status:** scraped
+
+### Product Marketing Manager
+
+- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5060190101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5060190101)
+- **Work Mode:** on-site
+- **Location:** România
 - **Status:** scraped
 
 ### Sales Development Representative France
