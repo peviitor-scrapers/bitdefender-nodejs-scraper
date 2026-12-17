@@ -7,14 +7,14 @@
 | CIF | 18189442 |
 | Brand | Bitdefender |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ŞOS ORHIDEELOR, NR.15A, CLADIREA ORHIDEEA TOWERS. ETAJELE 10.11 SI 12 |
+| Location | Bucuresti |
 | Website | [https://www.bitdefender.ro](https://www.bitdefender.ro) |
 | Careers | [https://www.bitdefender.com/ro-ro/company/careers/jobs](https://www.bitdefender.com/ro-ro/company/careers/jobs) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
 ## Current Job Listings (29)
 
-_Generated: 2026-12-16T16:55:02.671Z_
+_Generated: 2026-12-17T12:41:46.990Z_
 
 ### AI Security Reseacher
 
