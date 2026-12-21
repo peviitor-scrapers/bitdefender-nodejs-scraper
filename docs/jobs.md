@@ -7,14 +7,14 @@
 | CIF | 18189442 |
 | Brand | Bitdefender |
 | Status | activ |
-| Location | Bucuresti |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ŞOS ORHIDEELOR, NR.15A, CLADIREA ORHIDEEA TOWERS. ETAJELE 10.11 SI 12 |
 | Website | [https://www.bitdefender.ro](https://www.bitdefender.ro) |
 | Careers | [https://www.bitdefender.com/ro-ro/company/careers/jobs](https://www.bitdefender.com/ro-ro/company/careers/jobs) |
-| Last Scraped | 2026-12-20 |
+| Last Scraped | 2026-12-21 |
 
-## Current Job Listings (29)
+## Current Job Listings (31)
 
-_Generated: 2026-12-20T11:51:28.039Z_
+_Generated: 2026-12-21T14:41:59.188Z_
 
 ### AI Security Reseacher
 
@@ -26,6 +26,20 @@ _Generated: 2026-12-20T11:51:28.039Z_
 ### B2B2C Cloud Solutions Architect
 
 - **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4952935101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/4952935101)
+- **Work Mode:** on-site
+- **Location:** Bucuresti
+- **Status:** scraped
+
+### Backend Developer
+
+- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5012615101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5012615101)
+- **Work Mode:** on-site
+- **Location:** Bucuresti
+- **Status:** scraped
+
+### Bid Manager
+
+- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5085654101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5085654101)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
