@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ŞOS ORHIDEELOR, NR.15A, CLADIREA ORHIDEEA TOWERS. ETAJELE 10.11 SI 12 |
 | Website | [https://www.bitdefender.ro](https://www.bitdefender.ro) |
 | Careers | [https://www.bitdefender.com/ro-ro/company/careers/jobs](https://www.bitdefender.com/ro-ro/company/careers/jobs) |
-| Last Scraped | 2026-12-28 |
+| Last Scraped | 2026-12-29 |
 
-## Current Job Listings (31)
+## Current Job Listings (32)
 
-_Generated: 2026-12-28T15:58:20.660Z_
+_Generated: 2026-12-29T14:46:37.345Z_
 
 ### AI Security Reseacher
 
@@ -145,6 +145,13 @@ _Generated: 2026-12-28T15:58:20.660Z_
 ### Sales Development Representative France
 
 - **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5018741101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5018741101)
+- **Work Mode:** on-site
+- **Location:** Bucuresti
+- **Status:** scraped
+
+### Sales Development Representative NEUR
+
+- **URL:** [https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5086866101](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5086866101)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
