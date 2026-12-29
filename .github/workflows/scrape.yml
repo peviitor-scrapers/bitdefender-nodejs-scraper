@@ -71,7 +71,8 @@ jobs:
             '{id:$id,company:$company,brand:$brand,status:"activ",location:[$loc],website:[$website],career:[$career],lastScraped:$today,scraperFile:$scraperFile}' \
             > company_data.json
 
-          curl -s -X PUT \
+          # The upsert is idempotent, so a dropped connection or a 5xx is retried.
+          curl -s --retry 5 --retry-delay 5 --retry-all-errors --connect-timeout 15 -X PUT \
             "https://api.peviitor.ro/v1/firme/company/add/" \
             -H "Content-Type: application/json" \
             --data-binary @company_data.json
